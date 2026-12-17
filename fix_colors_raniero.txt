@@ -1,0 +1,7 @@
+Stack.setDisplayMode("color");
+Stack.setChannel(1);
+run("Grays");
+Stack.setChannel(3);
+run("Magenta");
+Property.set("CompositeProjection", "Sum");
+Stack.setDisplayMode("composite");
